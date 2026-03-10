@@ -1,6 +1,4 @@
-package IntType;
-
-public class Main
+public class Test
 {
     public static void main(String[] args)
     {
@@ -10,14 +8,10 @@ public class Main
         stack.push(20);
         stack.push(30);
 
-
         System.out.println("Top elements:" + stack.top());
-
         stack.pop();
         System.out.println("Top after pop:" + stack.top());
-
         System.out.println("stack size :" +stack.getSize());
-
         System.out.println("Is stack empty:" +stack.isEmpty());
     }
 }

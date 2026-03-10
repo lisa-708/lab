@@ -1,5 +1,3 @@
-package IntType;
-
 public class MyStack
 {
     private int stackPointer;
